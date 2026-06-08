@@ -1,0 +1,6 @@
+{
+  "name": "The Fold",
+  "description": "A mind-bending spatial puzzle game where you manipulate reality by folding the level map itself. Collapse distances, connect pathways, and explore immersive papercraft topology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
